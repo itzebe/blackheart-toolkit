@@ -444,3 +444,6 @@ billable capability (paid You.com research/contents) refuses to run unless the
 caller explicitly opts in *and* sets a hard per-run call cap. Private engagement
 evidence lives under `research/private/` and is gitignored — never commit target
 data, secrets, or bounty-confidential material.
+
+## 新增功能
+- 添加对 POLICY BLOCKED 状态的处理逻辑，过滤掉此类状态的目标。
